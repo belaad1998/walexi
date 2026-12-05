@@ -1,0 +1,25 @@
+# هر خط یک منبع است. فرمت:   دسته | آدرس فید
+# دسته می‌تواند یکی از این‌ها باشد:
+#   crypto = فقط اخبار کریپتو
+#   oil    = فقط اخبار نفت
+#   all    = هر دو (برای خبرگزاری‌های عمومی)
+# خط‌هایی که با علامت # شروع می‌شوند نادیده گرفته می‌شوند.
+
+# --- کریپتو ---
+crypto | https://arzdigital.com/feed/
+crypto | https://ramzarz.news/feed/
+crypto | https://nobitex.ir/mag/feed/
+
+# --- عمومی (هم نفت هم کریپتو، با فیلتر کلمه) ---
+all | https://feeds.bbci.co.uk/persian/rss.xml
+all | https://rss.dw.com/xml/rss-per-all
+all | https://parsi.euronews.com/rss
+
+# --- کانال‌های تلگرام (عمومی) ---
+crypto | https://t.me/tignal
+crypto | https://t.me/CrWhale
+crypto | https://t.me/Aqay_Tahlilgar
+
+# --- توییتر ---
+# اکانت @USABehFarsi: در rss.app یک فید برایش بساز، لینکش را جای XXXX بگذار و علامت # اول خط را بردار:
+# all | https://rss.app/feeds/XXXXXXXXXXXX.xml
